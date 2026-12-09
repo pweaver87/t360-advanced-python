@@ -35,3 +35,11 @@ productNames.pop(3)
 
 for productName in productNames:
     print(productName)
+
+print("------")
+
+for productName in productNames[1:3]:
+    print(productName)
+
+if "Chamomile Tea" in productNames:
+    print("Chamomile Tea is in the list")
